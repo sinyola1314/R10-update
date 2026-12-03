@@ -1,4 +1,4 @@
 R10 小熊猫字体典 v0.3.0（Windows）
 version = 0.3.0
 setup = GitHub | https://github.com/sinyola1314/R10-update/releases/download/v0.3.0/R10-Setup-v0.3.0.exe
-sha256 = 68be62fee52a947dcfacb74c130706c076b01f7bb62cf43d0799a37dd6945400
+sha256 = 4057fb668a89ecc5e331988d2189833cd2f12a6bab7be0526bddb170ffe7bf1d
