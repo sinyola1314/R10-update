@@ -8,4 +8,4 @@
 
 `version.txt`（Windows）、`mac-version.txt`（Mac）是最新版本信息，由打包程序自动更新，请不要手动改。
 
-小熊猫稿箱 · © 2026 常州囿一九设计工作室 · 作者 囿一九_YOKKY（yokkytg@foxmail.com）
+小熊猫稿箱 · © 2026 囿一九 · 作者 囿一九_YOKKY（yokkytg@foxmail.com）
