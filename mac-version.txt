@@ -1,4 +1,4 @@
-R10 小熊猫字体典 v0.5.1（Mac）
-version = 0.5.1
-setup = GitHub | https://github.com/sinyola1314/R10-update/releases/download/v0.5.1/R10-v0.5.1.dmg
-sha256 = b2fc9b1869e3d3333d63babecf26e5aa33cce02844139506ee79cdec25fe53f4
+R10 小熊猫字体典 v0.5.2（Mac）
+version = 0.5.2
+setup = GitHub | https://github.com/sinyola1314/R10-update/releases/download/v0.5.2/R10-v0.5.2.dmg
+sha256 = 87d524e5af27bbeb6accb7ea3afc5f83cbc81191be3de68b51512d70a8a5239f
