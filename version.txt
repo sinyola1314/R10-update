@@ -1,4 +1,4 @@
-R10 小熊猫字体典 v0.5.2（Windows）
-version = 0.5.2
-setup = GitHub | https://github.com/sinyola1314/R10-update/releases/download/v0.5.2/R10-Setup-v0.5.2.exe
-sha256 = ff505927247df77632dd02028981578cd7f42a08b555416bd159e005e33607d2
+R10 小熊猫字体典 v0.5.3（Windows）
+version = 0.5.3
+setup = GitHub | https://github.com/sinyola1314/R10-update/releases/download/v0.5.3/R10-Setup-v0.5.3.exe
+sha256 = 6f21f86b38077dcdbd988b966f55277229ff92a2483698bd50c898e2bb9b6b2e
